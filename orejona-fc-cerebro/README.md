@@ -1,20 +1,23 @@
 # Cerebro de automatización — Orejona FC
 
-Este directorio guarda las reglas editoriales, el flujo operativo y las ideas de automatización de Orejona FC dentro del repositorio `dhyaz/Claude`.
+## Arquitectura acordada
 
-## Límites de proyecto
-- Este cerebro vive únicamente en `dhyaz/Claude`.
-- `dhyaz/Orejona-FC` es el proyecto web de diseño y queda fuera de este cambio. No modificarlo como parte de este flujo.
-- GitHub conserva esta documentación como fuente persistente del proyecto. Graphify puede complementar la memoria, pero no se considera guardado hasta que la interfaz confirme que la nota está publicada y recuperable.
-- La documentación del flujo no significa que haya una tarea ejecutándose automáticamente en segundo plano.
+- **Graphify es el cerebro principal:** memoria de decisiones, reglas editoriales, contexto, ideas, restricciones y aprendizajes; debe consultarse antes de trabajar y actualizarse cuando haya decisiones duraderas.
+- **GitHub es almacenamiento documental/versionado y respaldo legible:** este directorio conserva los procedimientos e ideas para consultar, revisar y recuperar.
+- **La carpeta de referencia es `dhyaz/Claude/orejona-fc-cerebro`.**
+- **`dhyaz/Orejona-FC` es otro proyecto y no debe modificarse** como parte de este flujo.
+
+> Importante: guardar una nota en Graphify no significa que ya esté publicada y recuperable. La memoria requiere procesamiento y, cuando se solicite, revisión/aprobación. Tampoco significa que exista una automatización ejecutándose en segundo plano.
 
 ## Documentos
-- [AUTOMATIZACION.md](./AUTOMATIZACION.md): procedimiento de investigación, creación, aprobación, publicación y verificación.
-- [IDEAS.md](./IDEAS.md): ideas y mejoras pendientes.
 
-## Estado inicial
-- Flujo editorial definido y documentado.
-- Publicación condicionada a la aprobación explícita del usuario.
-- Integraciones y disponibilidad de cada plataforma deben comprobarse durante cada ejecución.
-- No afirmar que un post se publicó sin evidencia verificable.
-- Próximo paso técnico: convertir el procedimiento documentado en una ejecución reproducible y comprobar cada integración antes de considerar el sistema automatizado.
+- [AUTOMATIZACION.md](./AUTOMATIZACION.md): flujo editorial y reglas de ejecución.
+- [IDEAS.md](./IDEAS.md): ideas acordadas y trabajo pendiente.
+
+## Flujo de trabajo de memoria
+
+1. Consultar Graphify antes de decidir o ejecutar trabajo relacionado con este cerebro.
+2. Aplicar las reglas recuperadas y comprobar los datos actuales cuando el tema lo requiera.
+3. Registrar en Graphify las decisiones duraderas, restricciones y aprendizajes nuevos.
+4. Mantener estos documentos de GitHub sincronizados como documentación y respaldo.
+5. No declarar una memoria disponible hasta confirmar que Graphify la devuelve; no declarar una automatización activa sin implementarla y probarla.
